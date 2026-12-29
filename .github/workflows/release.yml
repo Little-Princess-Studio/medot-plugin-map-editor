@@ -1,0 +1,16 @@
+name: Release Plugin
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  publish:
+    uses: Little-Princess-Studio/medot-official-plugin-registry/.github/workflows/publish-plugin.yml@main
+    with:
+      plugin_name: 'Map Editor'
+      plugin_description: 'Official tile map, layer, and event placement workspace for Medot projects.'
+      target: 'any'
+    secrets: inherit

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "pluginId": "medot-plugin-map-editor",
+  "templateIds": [],
+  "frontend": "frontend/index.ts",
+  "dependencies": [],
+  "composition": {
+    "kind": "shared",
+    "forTemplates": [
+      "standard",
+      "rmva"
+    ],
+    "forTargets": [],
+    "requires": [],
+    "provides": [],
+    "defaults": []
+  }
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128">
+  <rect x="0" y="0" width="32" height="32" fill="#2ecc71" />
+  <rect x="32" y="0" width="32" height="32" fill="#27ae60" />
+  <rect x="64" y="0" width="32" height="32" fill="#f1c40f" />
+  <rect x="96" y="0" width="32" height="32" fill="#e67e22" />
+  
+  <rect x="0" y="32" width="32" height="32" fill="#3498db" />
+  <rect x="32" y="32" width="32" height="32" fill="#2980b9" />
+  <rect x="64" y="32" width="32" height="32" fill="#9b59b6" />
+  <rect x="96" y="32" width="32" height="32" fill="#8e44ad" />
+  
+  <rect x="0" y="64" width="32" height="32" fill="#34495e" />
+  <rect x="32" y="64" width="32" height="32" fill="#2c3e50" />
+  <rect x="64" y="64" width="32" height="32" fill="#95a5a6" />
+  <rect x="96" y="64" width="32" height="32" fill="#7f8c8d" />
+
+  <rect x="0" y="96" width="32" height="32" fill="#e74c3c" />
+  <rect x="32" y="96" width="32" height="32" fill="#c0392b" />
+  <rect x="64" y="96" width="32" height="32" fill="#ecf0f1" />
+  <rect x="96" y="96" width="32" height="32" fill="#bdc3c7" />
+  
+  <!-- Add simple grid lines to make it obvious they are tiles -->
+  <path d="M0 32 H128 M0 64 H128 M0 96 H128 M32 0 V128 M64 0 V128 M96 0 V128" stroke="#000" stroke-width="1" stroke-opacity="0.2" />
+</svg>

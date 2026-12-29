@@ -1,0 +1,19 @@
+{
+  "name": "@medot/plugin-map-editor",
+  "version": "0.1.0",
+  "description": "Official tile map, layer, and event placement workspace for Medot projects.",
+  "type": "module",
+  "scripts": {
+    "build": "vue-tsc --noEmit -p tsconfig.json"
+  },
+  "files": [
+    "frontend",
+    "medot-template.json"
+  ],
+  "exports": {
+    ".": "./frontend/index.ts"
+  },
+  "peerDependencies": {
+    "@medot/editor-core": "*"
+  }
+}
